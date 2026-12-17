@@ -1,8 +1,10 @@
+from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
 
-saved = joblib.load("model.joblib")
+model_path=Path(__file__).parent / "models" / "model.joblib"
+saved = joblib.load(model.path)
 model, options = saved["model"], saved["options"]
 
 st.title("Order Review Risk Checker")
