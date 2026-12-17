@@ -16,10 +16,11 @@ A bad review means 1 or 2 stars. Late means delivered after the estimated date.
 
 ## Key findings
 
-- Bad review rate: 46.88% for late orders vs 8.36% for on-time orders.
-- Highest-risk states and categories (500+ orders): \_\_
-- Best model: ** (PR-AUC **, ROC-AUC \_\_).
-- The riskiest 10% of test orders contained 26.8% of bad reviews.
+- Bad review rate: **46.88%** for late orders vs. **8.36%** for on-time orders.
+- Highest-risk states and categories (50+ orders): **Alagoas** (20.1% predicted risk) and **'office_furniture '** (26.8% predicted risk).
+- Best model: **XGBoost** (Test PR-AUC: **0.238**, ROC-AUC: **0.648**).
+- The riskiest 10% of test orders had a **26.8% bad review rate** (vs. 9.7% overall) and captured **27.7% of all bad reviews**.
+
 
 ## Dashboard
 
