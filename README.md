@@ -2,7 +2,6 @@
 
 **Which orders are likely to get a bad review, and what can the business do before it happens?**
 
-[Live demo](ADD_LINK)
 
 ## Data
 Public Brazilian E-Commerce dataset by Olist (Kaggle). About 96,000 delivered orders.
