@@ -24,8 +24,8 @@ A bad review means 1 or 2 stars. Late means delivered after the estimated date.
 ## Dashboard
 
 ![Overview](images/overview.png)
-![Problem areas](images/problem areas.png)
-![Priority list](images/priority list.png)
+![Problem areas](images/problem_areas.png)
+![Priority list](images/priority_list.png)
 
 ## Recommendation
 
